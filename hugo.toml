@@ -1,0 +1,7 @@
+title = 'Bernardo Oliveira'
+locale = 'en-us'
+
+# disabling blog features for now
+disableKinds = ['taxonomy', 'term']
+[outputs]
+    home = ['html']

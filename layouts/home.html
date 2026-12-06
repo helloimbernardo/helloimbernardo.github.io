@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>{{ .Site.Title }}</title>
+	{{ partial "common_head.html" . }}
+</head>
+
+<body class="home">
+	{{ partial "navbar.html" . }}
+
+	<div class="grid home-content">
+		<div class="train-map">
+			<div class="train-bar top"></div>
+			<div class="train-bar vertical">
+				<ul>
+					<li>
+						<a class="train-stop-link" target="_blank" href="https://www.instagram.com/helloimbernardo/">Instagram</a>
+					</li>
+					<li>
+						<a class="train-stop-link" target="_blank" href="https://github.com/helloimbernardo">GitHub</a>
+					</li>
+					<li>
+						<a class="train-stop-link" target="_blank" href="https://www.flickr.com/photos/helloimbernardo/">Flickr</a>
+					</li>
+				</ul>
+			</div>
+			<div class="train-bar bottom"></div>
+		</div>
+		<div class="infoblock">
+			<div class="rule"></div>
+			<div class="info-content">
+				<h2>About Me</h2>
+                <!--  TODO: Write a short bio -->
+                <p>Hi! I'm Bernardo Oliveira, an Engineering student in the field of Telecommunications and Informatics with an interest in software development, radio, and networking.</p>
+                <p></p>
+			</div>
+		</div>
+	</div>
+
+</body>
+
+</html>
